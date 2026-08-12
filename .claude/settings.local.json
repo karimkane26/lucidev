@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(npx vite:*)",
+      "Bash(ls \"c:\\\\Users\\\\DELL\\\\Desktop\\\\portfolio\\\\node_modules\\\\.bin\"\" | grep -i vite 2>&1 || echo \"not found \")",
+      "Bash(npm install:*)",
+      "WebFetch(domain:apisenegal.sn)",
+      "WebFetch(domain:daroukhadimtrading.com)",
+      "WebFetch(domain:globalprimepartner.fr)",
+      "WebFetch(domain:lassanasiby.com)",
+      "Bash(curl -s https://lassanasiby.com/)",
+      "Bash(curl -s --max-filesize 100000 https://lassanasiby.com/)",
+      "Read(//tmp/**)",
+      "Bash(python3 -c \"import sys; content = sys.stdin.read\\(\\); print\\(content\\)\")"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  }
+}
