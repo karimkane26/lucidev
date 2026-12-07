@@ -1,0 +1,2 @@
+Mets ici ton head.webp (npm run make-head -- ta-photo.png).
+Tant que ce dossier est vide, le site utilise le buste du template.
